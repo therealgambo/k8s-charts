@@ -1,2 +1,2 @@
-url: oci://ghcr.io/grafana-community/helm-charts/tempo-distributed:4.2.3
+url: oci://ghcr.io/grafana-community/helm-charts/tempo-distributed:4.4.1
 packageVersion: 01
