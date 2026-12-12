@@ -1,6 +1,6 @@
 --- charts-original/templates/controller.yaml
 +++ charts/templates/controller.yaml
-@@ -7,10 +7,11 @@
+@@ -10,10 +10,11 @@
    namespace: {{ .Release.Namespace | quote }}
    labels:
      {{- include "aws-ebs-csi-driver.labels" . | nindent 4 }}
@@ -14,7 +14,7 @@
  spec:
    replicas: {{ .Values.controller.replicaCount }}
    {{- if or (kindIs "float64" .Values.controller.revisionHistoryLimit) (kindIs "int64" .Values.controller.revisionHistoryLimit) }}
-@@ -48,6 +49,7 @@
+@@ -49,6 +50,7 @@
          {{- toYaml . | nindent 8 }}
          {{- end }}
        serviceAccountName: {{ .Values.controller.serviceAccount.name | quote }}

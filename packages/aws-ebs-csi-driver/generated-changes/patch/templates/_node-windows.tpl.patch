@@ -9,7 +9,7 @@
  spec:
    {{- if or (kindIs "float64" .Values.node.revisionHistoryLimit) (kindIs "int64" .Values.node.revisionHistoryLimit) }}
    revisionHistoryLimit: {{ .Values.node.revisionHistoryLimit }}
-@@ -40,6 +42,7 @@
+@@ -38,6 +40,7 @@
          {{- toYaml . | nindent 8 }}
          {{- end }}
        serviceAccountName: {{ .Values.node.serviceAccount.name | quote }}
