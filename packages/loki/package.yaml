@@ -1,2 +1,2 @@
-url: oci://ghcr.io/grafana-community/helm-charts/loki:22.1.1
+url: oci://ghcr.io/grafana-community/helm-charts/loki:22.3.0
 packageVersion: 01
