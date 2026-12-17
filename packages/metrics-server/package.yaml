@@ -1,4 +1,4 @@
 url: https://github.com/kubernetes-sigs/metrics-server.git
 subdirectory: charts/metrics-server
-commit: 33266a7802311861439a2a474abf0952824c5339
+commit: d65fc240d2f5de07f60f6fc95c6cfa915592b094
 packageVersion: 01
