@@ -1,2 +1,2 @@
-url: oci://quay.io/jetstack/charts/cert-manager:v1.21.3
+url: oci://quay.io/jetstack/charts/cert-manager:v1.22.0
 packageVersion: 01
