@@ -1,4 +1,4 @@
 url: https://github.com/kubernetes-sigs/gateway-api.git
-commit: e26d183dbbc1bb782b78addbd26faba03955c152
+commit: 1f723f2ee5474d6d375cecabe132415ed3ad0bef
 subdirectory: config/crd/standard
 packageVersion: 01
