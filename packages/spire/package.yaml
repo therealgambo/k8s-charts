@@ -1,4 +1,4 @@
 url: https://github.com/spiffe/helm-charts-hardened.git
 subdirectory: charts/spire
-commit: 2f2aab8bae98126fee5b70d7c9417f3ee964cbaf
+commit: 2570aea83140bf559c88fe05839591e6c84597f4
 packageVersion: 01
