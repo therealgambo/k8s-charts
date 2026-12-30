@@ -46,7 +46,7 @@
  Service selector labels
  Params:
    ctx = . context
-@@ -644,9 +676,10 @@
+@@ -652,9 +684,10 @@
  {{- $componentSection := include "mimir.componentSectionFromName" . | fromYaml -}}
  {{- if and (or $componentSection.zoneAwareReplication.enabled $componentSection.zoneAwareReplication.migration.enabled) .rolloutZoneName }}
  {{- $map := dict "rollout-max-unavailable" ($componentSection.zoneAwareReplication.maxUnavailable | toString) -}}
