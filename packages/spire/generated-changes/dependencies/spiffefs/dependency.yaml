@@ -1,0 +1,6 @@
+workingDir: ""
+url: https://github.com/spiffe/helm-charts-hardened.git
+subdirectory: charts/spiffefs
+commit: 2570aea83140bf559c88fe05839591e6c84597f4
+ignoreDependencies: []
+replacePaths: []
